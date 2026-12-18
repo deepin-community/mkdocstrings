@@ -3,6 +3,8 @@ for *mkdocstrings* and more generally Markdown documentation.
 
 ## Automatic code reference pages
 
+TIP: **[mkdocs-autoapi](https://github.com/jcayers20/mkdocs-autoapi) and [mkdocs-api-autonav](https://github.com/tlambert03/mkdocs-api-autonav) are MkDocs plugins that automatically generate API documentation from your project's source code. They were inspired by the recipe below.**
+
 *mkdocstrings* allows to inject documentation for any object
 into Markdown pages. But as the project grows, it quickly becomes
 quite tedious to keep the autodoc instructions, or even the dedicated
@@ -204,7 +206,7 @@ plugins:
 
 Then, the previous script is updated like so:
 
-```python title="scripts/gen_ref_pages.py" hl_lines="7 23 31 32"
+```python title="scripts/gen_ref_pages.py" hl_lines="7 24 32 33"
 """Generate the code reference pages and navigation."""
 
 from pathlib import Path
@@ -278,7 +280,7 @@ Well, this is possible thanks to a third plugin:
 
 Update the script like this:
 
-```python title="scripts/gen_ref_pages.py" hl_lines="20 21"
+```python title="scripts/gen_ref_pages.py" hl_lines="21 22"
 """Generate the code reference pages and navigation."""
 
 from pathlib import Path
@@ -364,16 +366,16 @@ extra_css:
 > To target `pycon` code blocks more specifically, you can configure the
 > `pymdownx.highlight` extension to use Pygments and set language classes
 > on code blocks:
-> 
+>
 > ```yaml title="mkdocs.yml"
 > markdown_extensions:
 > - pymdownx.highlight:
 >     use_pygments: true
 >     pygments_lang_class: true
 > ```
-> 
+>
 > Then you can update the CSS selector like this:
-> 
+>
 > ```css title="docs/css/code_select.css"
 > .language-pycon .gp, .language-pycon .go { /* Generic.Prompt, Generic.Output */
 >     user-select: none;
@@ -404,4 +406,51 @@ Try to select the following code block's text:
 >>> for word in ("Hello", "mkdocstrings!"):
 ...     print(word, end=" ")
 Hello mkdocstrings!
+```
+
+## Hide documentation strings from source code blocks
+
+Since documentation strings are rendered by handlers, it can sometimes feel redundant to show these same documentation strings in source code blocks (when handlers render those).
+
+There is a general workaround to hide these docstrings from source blocks using CSS:
+
+```css
+/* These CSS classes depend on the handler. */
+.doc-contents details .highlight code {
+  line-height: 0;
+}
+.doc-contents details .highlight code > * {
+  line-height: initial;
+}
+.doc-contents details .highlight code > .sd {  /* Literal.String.Doc */
+  display: none;
+}
+```
+
+Note that this is considered a workaround and not a proper solution, because it has side-effects like also removing blank lines.
+
+## Automatic highlighting for indented code blocks in docstrings
+
+Depending on the language used in your code base and the mkdocstrings handler used to document it, you might want to set a default syntax for code blocks added to your docstrings. For example, to default to the Python syntax:
+
+```yaml title="mkdocs.yml"
+markdown_extensions:
+- pymdownx.highlight:
+    default_lang: python
+```
+
+Then in your docstrings, indented code blocks will be highlighted as Python code:
+
+```python
+def my_function():
+    """This is my function.
+
+    The following code will be highlighted as Python:
+
+        result = my_function()
+        print(result)
+
+    End of the docstring.
+    """
+    pass
 ```

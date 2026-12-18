@@ -26,4 +26,13 @@ manpage. In short:
     cd mkdocstrings
     gbp buildpackage --git-pbuilder
 
- -- Carsten Schoenert <c.schoenert@t-online.de>  Sun, 10 Mar 2022 07:43:00 +0200
+
+Missing package to run the tests completely
+-------------------------------------------
+
+Upstream added in 0.29 a new dependency that is needed to run all tests in the
+test suite.
+
+https://github.com/pawamoy/mkdocs-llmstxt
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sun, 16 Mar 2025 12:13:00 +0200

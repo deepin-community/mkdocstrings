@@ -1,0 +1,24 @@
+From: Carsten Schoenert <c.schoenert@t-online.de>
+Date: Sun, 26 Feb 2023 19:55:01 +0100
+Subject: docs: Disable mkdocs-coverage plugin in config
+
+The MkDocs plugin coverage aren't packaged yet for Debian.
+
+Forwarded: Not-Needed
+---
+ mkdocs.yml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/mkdocs.yml b/mkdocs.yml
+index 828a81a..9afdda2 100644
+--- a/mkdocs.yml
++++ b/mkdocs.yml
+@@ -129,7 +129,7 @@ plugins:
+ - autorefs
+ - markdown-exec
+ - section-index
+-- coverage
++#- coverage
+ - mkdocstrings:
+     handlers:
+       python:

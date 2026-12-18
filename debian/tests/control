@@ -1,13 +1,14 @@
 Tests:
  upstream-tests
 Depends:
- mkdocs,
- mkdocs-autorefs,
+ mkdocs (>= 1.6.0),
+ mkdocs-autorefs (>= 1.4.0),
  mkdocs-material,
  mkdocs-material-extensions,
  mkdocs-literate-nav,
- mkdocstrings-python-handlers,
+ mkdocstrings-python-handlers (>= 1.16.2),
  python3-all,
+ python3-dirty-equals,
  python3-markdown-callouts,
  python3-markdown-exec,
  python3-pygments (>> 2.12),
