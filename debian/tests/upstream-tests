@@ -2,11 +2,7 @@
 
 set -e -u
 
-# The test in that file requires the mkdocs AddOn git-committers that isn't
-# packaged yet.
-rm -f tests/test_plugin.py
-
-# The test 'test_extended_templates'' needs the package mkdocstrings-python-legacy
+# The test 'test_extended_templates' needs the package mkdocstrings-python-legacy
 # which can't be co-installed together with mkdocstrings-python-handlers.
 # Thus the test is disabled.
 

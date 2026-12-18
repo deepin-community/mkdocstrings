@@ -1,3 +1,106 @@
+mkdocstrings (0.29.1-1) unstable; urgency=medium
+
+  [ Carsten Schoenert ]
+  * [a579eda] d/rules: Drop variable PYBUILD_SYSTEM
+
+  [ Kathara Sasikumar ]
+  * [8c6b956] New upstream version 0.29.1
+
+ -- Kathara Sasikumar <katharasasikumar007@gmail.com>  Thu, 10 Apr 2025 22:23:23 +0530
+
+mkdocstrings (0.29.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * [1c663da] d/tests/control: Sync versioned test dependencies with
+    Build-Depends
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 18 Mar 2025 10:55:52 +0000
+
+mkdocstrings (0.29.0-2) unstable; urgency=medium
+
+  * [ecd604a] d/control: Set a versioned dep on mkdocs
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Mon, 17 Mar 2025 21:49:37 +0200
+
+mkdocstrings (0.29.0-1) unstable; urgency=medium
+
+  * [fbf8c46] New upstream version 0.29.0
+  * [9ba8a23] Rebuild patch queue from patch-queue branch
+    Refresh existing patches.
+  * [f52f528] d/control: Set some more versions requierements on B-D
+  * [f9f0abf] d/control: Add new needed test build dependency
+  * [8733042] d/rules: Re-enable mostly all tests
+  * [ce63fe6] d/README.source: Add hint about missing package
+  * [2c44cb6] autopkgtest: Update package list and test config
+  * [d0afc74] d/copyright: Update year data
+  * [9abcb1a] d/control: Bump Standards-Version to 4.7.2
+    No further changes needed.
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sun, 16 Mar 2025 14:25:45 +0200
+
+mkdocstrings (0.28.2-1) unstable; urgency=medium
+
+  * [67cfdd2] New upstream version 0.28.2
+  * [d53f125] Rebuild patch queue from patch-queue branch
+    Removed patch:
+    tests-Fix-test-call-due-changed-functions.patch
+  * [c007ea0] d/control: Requiring mkdocs-autorefs (>= 1.4.0)
+  * [47f8980] d/rules: Ignore tests depending mkdocs-get-deps
+  * [2fcf573] autopkgtest: Adjust the test call
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sat, 01 Mar 2025 16:12:25 +0200
+
+mkdocstrings (0.27.0-3) unstable; urgency=medium
+
+  * [3bec88c] d/control: Require mkdocs-autorefs >= 1.3.0 while build
+  * [ef78c08] autopktests: Require mkdocs-autorefs >= 1.3.0
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sun, 19 Jan 2025 06:47:44 +0200
+
+mkdocstrings (0.27.0-2) unstable; urgency=medium
+
+  * [4ed40fc] d/gbp.conf: Remove unneeded entry
+  * [82631f1] Rebuild patch queue from patch-queue branch
+    Added patch:
+    tests-Fix-test-call-due-changed-functions.patch
+    Reworked/reamed patch:
+    docs-Disable-some-plugins-in-config.patch
+    -> docs-Disable-mkdocs-coverage-plugin-in-config.patch
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Sat, 18 Jan 2025 10:02:21 +0200
+
+mkdocstrings (0.27.0-1) unstable; urgency=medium
+
+  * [2ebdbdd] New upstream version 0.27.0
+  * [8b2b935] d/rules: Ignore test_load_inventory in dh_auto_test
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Tue, 12 Nov 2024 08:42:07 +0100
+
+mkdocstrings (0.26.1-2) unstable; urgency=medium
+
+  * [490c173] d/control: Set a dependency on mkdocs-autorefs >= 1.2.0
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Mon, 16 Sep 2024 21:45:42 +0200
+
+mkdocstrings (0.26.1-1) unstable; urgency=medium
+
+  * [3970e1c] New upstream version 0.26.1
+
+ -- Carsten Schoenert <c.schoenert@t-online.de>  Fri, 13 Sep 2024 17:33:47 +0200
+
+mkdocstrings (0.25.2-1) unstable; urgency=medium
+
+  * [3b53d49] New upstream version 0.25.2
+
+ -- Kathara Sasikumar <katharasasikumar007@gmail.com>  Wed, 28 Aug 2024 05:32:39 +0530
+
+mkdocstrings (0.25.1-1) unstable; urgency=medium
+
+  * [4a4687f] New upstream version 0.25.1
+  * [c927cea] d/control: Add myself to Uploaders
+
+ -- Kathara Sasikumar <katharasasikumar007@gmail.com>  Tue, 28 May 2024 22:43:42 +0530
+
 mkdocstrings (0.24.3-1) unstable; urgency=medium
 
   * [1dcda3b] New upstream version 0.24.3
